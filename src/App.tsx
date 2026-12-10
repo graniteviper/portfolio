@@ -33,7 +33,7 @@ const TerminalPortfolio: React.FC = () => {
     <pre
       className="font-mono whitespace-pre-wrap text-md leading-tight"
       style={{
-        color: "#00ff00",
+        color: "#dc2626",
         fontFamily: '"Courier New", Courier, monospace',
       }}
     >
@@ -145,7 +145,7 @@ TOOLS & WORKFLOW:
       <pre
         className="font-mono whitespace-pre-wrap text-md leading-tight"
         style={{
-          color: "#00ff00",
+          color: "#dc2626",
           fontFamily: '"Courier New", Courier, monospace',
         }}
       >
@@ -163,7 +163,7 @@ PROJECT_001: DECENTRALISED UPTIME MONITOR
           href="https://uptimemonitor.tandev-prod.fun/"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline text-[#00ff00] ml-1"
+          className="underline text-red-600 ml-1"
         >
           Visit Site
         </a>
@@ -180,7 +180,7 @@ PROJECT_002: X-post
           href="https://x-post-delta.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline text-[#00ff00] ml-1"
+          className="underline text-red-600 ml-1"
         >
           Visit Site
         </a>
@@ -197,7 +197,7 @@ PROJECT_003: Adobe Hackathon
           href="https://github.com/graniteviper/animated-octo-potato"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline text-[#00ff00] ml-1"
+          className="underline text-red-600 ml-1"
         >
           Visit Repository
         </a>
@@ -214,7 +214,7 @@ PROJECT_004: Todo backend in Rust
           href="https://github.com/graniteviper/laughing-octo-engine"
           target="_blank"
           rel="noopener noreferrer"
-          className="underline text-[#00ff00] ml-1"
+          className="underline text-red-600 ml-1"
         >
           Visit Repository
         </a>
@@ -268,7 +268,7 @@ CERTIFICATIONS:
     banner: () => (
       <div
         className="whitespace-pre text-xs leading-tight"
-        style={{ color: "#00ff00" }}
+        style={{ color: "#dc2626" }}
       >
         {ascii}
       </div>
@@ -327,7 +327,7 @@ You are now operating with elevated privileges.`),
         output: (
           <div
             className="whitespace-pre text-xs leading-tight mb-4"
-            style={{ color: "#00ff00" }}
+            style={{ color: "#dc2626" }}
           >
             {ascii}
           </div>
@@ -431,28 +431,28 @@ Type 'help' for available commands.`),
       onClick={() => inputRef.current?.focus()}
       style={{
         fontFamily: '"Courier New", Courier, monospace',
-        color: "#00ff00",
+        color: "#dc2626",
       }}
     >
       <div ref={terminalRef} className="min-h-screen overflow-y-auto pb-20">
         {history.map((item, idx) => (
           <div key={idx} className="mb-2">
             {item.command && (
-              <div className="flex items-start" style={{ color: "#00ff00" }}>
+              <div className="flex items-start" style={{ color: "#dc2626" }}>
                 <span>root@terminal:~#</span>
                 <span className="ml-2">{item.command}</span>
               </div>
             )}
             <div
               className="mt-1 whitespace-pre-wrap"
-              style={{ color: "#00ff00" }}
+              style={{ color: "#dc2626" }}
             >
               {typeof item.output === "string" ? item.output : item.output}
             </div>
           </div>
         ))}
         <div ref={scrollEndRef} />
-        <div className="flex items-start" style={{ color: "#00ff00" }}>
+        <div className="flex items-start" style={{ color: "#dc2626" }}>
           <span>root@terminal:~#</span>
           <div className="ml-2 flex-1 relative">
             <input
@@ -463,7 +463,7 @@ Type 'help' for available commands.`),
               onKeyDown={handleKeyDown}
               className="bg-transparent outline-none w-full"
               style={{
-                color: "#00ff00",
+                color: "#dc2626",
                 caretColor: "transparent",
               }}
               autoFocus
@@ -475,7 +475,7 @@ Type 'help' for available commands.`),
                 left: `${input.length * 0.6}em`,
                 top: 0,
                 opacity: showCursor ? 1 : 0,
-                color: "#00ff00",
+                color: "#dc2626",
               }}
             >
               █
@@ -486,7 +486,7 @@ Type 'help' for available commands.`),
 
       <div
         className="fixed bottom-2 right-4 text-xs opacity-50"
-        style={{ color: "#00ff00" }}
+        style={{ color: "#dc2626" }}
       >
         [PRESS TAB FOR AUTOCOMPLETE] [↑/↓ FOR HISTORY]
       </div>
